@@ -1,8 +1,15 @@
 #include <stdio.h>
  
 int main(void) {
-    int number;
-    for (number = 3; number <= 20; number++) {
+    int start;
+    int end;
+
+    printf("Geben Sie die Startzahl ein: ");
+    scanf("%d", &start);
+    printf("Geben Sie die Endzahl ein: ");
+    scanf("%d", &end);
+
+    for (int number = start; number <= end; number++) {
         printf("%d\n", number);
     }
  
