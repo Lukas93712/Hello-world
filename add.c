@@ -1,5 +1,5 @@
 #include <stdio.h>
-// zum compelieren folgen Sie dem befehl: gcc add.c -o add
+// zum compelieren folgen Sie dem befehl:
 int main(void) {
     int x;
     int y;
@@ -24,3 +24,4 @@ int main(void) {
     printf("x/y=%.2f\n", div);
     return 0;
 }
+ 
